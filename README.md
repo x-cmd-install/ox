@@ -14,13 +14,13 @@ x install ox
 
 ## Code insight
 
-Total: **13,987** lines of code across **66** files in the top 5 languages.
+Total: **15,364** lines of code across **68** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 11,012 | 807 | 645 | 38 |
-| Lua | 2,874 | 324 | 236 | 22 |
-| Toml | 61 | 6 | 8 | 2 |
+| Rust | 12,117 | 761 | 732 | 40 |
+| Lua | 3,143 | 300 | 240 | 22 |
+| Toml | 64 | 6 | 9 | 2 |
 | Sh | 24 | 8 | 5 | 3 |
 | Svg | 16 | 0 | 0 | 1 |
 
@@ -41,38 +41,38 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `0.7.7` (2025-03-13)
-- **Last commit**: 2025-03-13
+- **Latest**: `0.8.0` (2026-12-14)
+- **Last commit**: 2026-12-14
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 3,759 · **Forks**: 124 · **Open issues**: 155 · **Contributors**: 12
+- **Stars**: 3,761 · **Forks**: 124 · **Open issues**: 155 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 41 · **Open PRs**: 8 · **Closed issues**: 129 · **Open issues**: 26 · **Commits**: 945
+- **Releases**: 46 · **Merged PRs**: 42 · **Open PRs**: 8 · **Closed issues**: 129 · **Open issues**: 26 · **Commits**: 970
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-17 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 360d | 2025-12-19 | 0 | 0 | 2 | 0 | 3 | 0 |
-| last720d | 2024-12-24 | 2 | 1 | 6 | 3 | 18 | 6 |
+| 30d | 2026-11-15 | 1 | 1 | 1 | 0 | 0 | 24 |
+| last60d | 2026-10-16 | 1 | 1 | 1 | 0 | 0 | 24 |
+| 90d | 2026-09-16 | 1 | 1 | 1 | 0 | 0 | 24 |
+| last180d | 2026-06-18 | 1 | 1 | 1 | 0 | 0 | 24 |
+| 360d | 2025-12-20 | 1 | 1 | 2 | 0 | 3 | 24 |
+| last720d | 2024-12-25 | 2 | 2 | 6 | 3 | 18 | 28 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [ox](https://github.com/curlpipe/ox/releases/download/0.7.7/ox) | 5.3 MiB | `other` |
-| [ox-0.7.7-1.x86_64.rpm](https://github.com/curlpipe/ox/releases/download/0.7.7/ox-0.7.7-1.x86_64.rpm) | 1.4 MiB | `runtime/rpm/x86_64` |
-| [ox-macos](https://github.com/curlpipe/ox/releases/download/0.7.7/ox-macos) | 6.1 MiB | `native/darwin/x64` |
-| [ox.exe](https://github.com/curlpipe/ox/releases/download/0.7.7/ox.exe) | 5.6 MiB | `other` |
-| [ox_0.7.7-1_amd64.deb](https://github.com/curlpipe/ox/releases/download/0.7.7/ox_0.7.7-1_amd64.deb) | 1.3 MiB | `runtime/deb/amd64` |
+| [ox](https://github.com/curlpipe/ox/releases/download/0.8.0/ox) | 5.8 MiB | `other` |
+| [ox-0.8.0-1.x86_64.rpm](https://github.com/curlpipe/ox/releases/download/0.8.0/ox-0.8.0-1.x86_64.rpm) | 1.5 MiB | `runtime/rpm/x86_64` |
+| [ox-macos](https://github.com/curlpipe/ox/releases/download/0.8.0/ox-macos) | 6.4 MiB | `native/darwin/x64` |
+| [ox.exe](https://github.com/curlpipe/ox/releases/download/0.8.0/ox.exe) | 6.0 MiB | `other` |
+| [ox_0.8.0-1_amd64.deb](https://github.com/curlpipe/ox/releases/download/0.8.0/ox_0.8.0-1_amd64.deb) | 1.3 MiB | `runtime/deb/amd64` |
 
 ## Improve this data
 
@@ -83,4 +83,4 @@ Install metadata for ox lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:48:41Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:16:59Z._

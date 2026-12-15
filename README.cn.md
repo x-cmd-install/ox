@@ -14,13 +14,13 @@ x install ox
 
 ## 代码洞察
 
-合计: **13,987** 行代码（覆盖前 5 种语言、共 **66** 个文件）。
+合计: **15,364** 行代码（覆盖前 5 种语言、共 **68** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 11,012 | 807 | 645 | 38 |
-| Lua | 2,874 | 324 | 236 | 22 |
-| Toml | 61 | 6 | 8 | 2 |
+| Rust | 12,117 | 761 | 732 | 40 |
+| Lua | 3,143 | 300 | 240 | 22 |
+| Toml | 64 | 6 | 9 | 2 |
 | Sh | 24 | 8 | 5 | 3 |
 | Svg | 16 | 0 | 0 | 1 |
 
@@ -41,38 +41,38 @@ x install ox
 
 ## 发布
 
-- **最新版本**: `0.7.7` (2025-03-13)
-- **最近提交**: 2025-03-13
+- **最新版本**: `0.8.0` (2026-12-14)
+- **最近提交**: 2026-12-14
 - **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 3,759 · **Fork**: 124 · **开放 issue**: 155 · **贡献者**: 12
+- **Star**: 3,761 · **Fork**: 124 · **开放 issue**: 155 · **贡献者**: 12
 
 ## 累计统计
 
-- **发布数**: 45 · **已合并 PR**: 41 · **开放 PR**: 8 · **已关闭 issue**: 129 · **开放 issue**: 26 · **提交数**: 945
+- **发布数**: 46 · **已合并 PR**: 42 · **开放 PR**: 8 · **已关闭 issue**: 129 · **开放 issue**: 26 · **提交数**: 970
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-17 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 360d | 2025-12-19 | 0 | 0 | 2 | 0 | 3 | 0 |
-| last720d | 2024-12-24 | 2 | 1 | 6 | 3 | 18 | 6 |
+| 30d | 2026-11-15 | 1 | 1 | 1 | 0 | 0 | 24 |
+| last60d | 2026-10-16 | 1 | 1 | 1 | 0 | 0 | 24 |
+| 90d | 2026-09-16 | 1 | 1 | 1 | 0 | 0 | 24 |
+| last180d | 2026-06-18 | 1 | 1 | 1 | 0 | 0 | 24 |
+| 360d | 2025-12-20 | 1 | 1 | 2 | 0 | 3 | 24 |
+| last720d | 2024-12-25 | 2 | 2 | 6 | 3 | 18 | 28 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [ox](https://github.com/curlpipe/ox/releases/download/0.7.7/ox) | 5.3 MiB | `other` |
-| [ox-0.7.7-1.x86_64.rpm](https://github.com/curlpipe/ox/releases/download/0.7.7/ox-0.7.7-1.x86_64.rpm) | 1.4 MiB | `runtime/rpm/x86_64` |
-| [ox-macos](https://github.com/curlpipe/ox/releases/download/0.7.7/ox-macos) | 6.1 MiB | `native/darwin/x64` |
-| [ox.exe](https://github.com/curlpipe/ox/releases/download/0.7.7/ox.exe) | 5.6 MiB | `other` |
-| [ox_0.7.7-1_amd64.deb](https://github.com/curlpipe/ox/releases/download/0.7.7/ox_0.7.7-1_amd64.deb) | 1.3 MiB | `runtime/deb/amd64` |
+| [ox](https://github.com/curlpipe/ox/releases/download/0.8.0/ox) | 5.8 MiB | `other` |
+| [ox-0.8.0-1.x86_64.rpm](https://github.com/curlpipe/ox/releases/download/0.8.0/ox-0.8.0-1.x86_64.rpm) | 1.5 MiB | `runtime/rpm/x86_64` |
+| [ox-macos](https://github.com/curlpipe/ox/releases/download/0.8.0/ox-macos) | 6.4 MiB | `native/darwin/x64` |
+| [ox.exe](https://github.com/curlpipe/ox/releases/download/0.8.0/ox.exe) | 6.0 MiB | `other` |
+| [ox_0.8.0-1_amd64.deb](https://github.com/curlpipe/ox/releases/download/0.8.0/ox_0.8.0-1_amd64.deb) | 1.3 MiB | `runtime/deb/amd64` |
 
 ## 改进这些数据
 
@@ -83,4 +83,4 @@ ox 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T14:48:42Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T20:17:00Z._
