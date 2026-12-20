@@ -1,32 +1,9 @@
-- repo: nix_stable_24_11
-  srcname: ox
-  visiblename: ox
-  version: 0.6.10
-  origversion: null
-  status: outdated
-  summary: Independent Rust text editor that runs in your terminal
-  maintainers:
-    - lythe1107@gmail.com
-  licenses:
-    - GPL-2.0-only
-- repo: nix_stable_25_05
-  srcname: ox
-  visiblename: ox
-  version: 0.7.7
-  origversion: null
-  status: newest
-  summary: Independent Rust text editor that runs in your terminal
-  maintainers:
-    - lythe1107@gmail.com
-    - kachick1@gmail.com
-  licenses:
-    - GPL-2.0-only
 - repo: nix_stable_25_11
   srcname: ox
   visiblename: ox
   version: 0.7.7
   origversion: null
-  status: newest
+  status: outdated
   summary: Independent Rust text editor that runs in your terminal
   maintainers:
     - lythe1107@gmail.com
@@ -38,7 +15,7 @@
   visiblename: ox-bin
   version: 0.7.7
   origversion: 0.7.7-1
-  status: newest
+  status: outdated
   summary: An independent Rust text editor that runs in your terminal!
   maintainers:
     - curlpipe@aur
@@ -59,7 +36,7 @@
 - repo: homebrew
   srcname: ox
   visiblename: ox
-  version: 0.7.7
+  version: 0.8.0
   origversion: null
   status: newest
   summary: Independent Rust text editor that runs in your terminal
@@ -85,7 +62,7 @@
   visiblename: ox
   version: 0.7.7
   origversion: null
-  status: newest
+  status: outdated
   summary: An independent Rust text editor that runs in your terminal!
   maintainers:
     - herbygillot@github
@@ -104,15 +81,49 @@
     - lythe1107@gmail.com
   licenses:
     - GPL-2.0-only
+- repo: nix_stable_24_11
+  srcname: ox
+  visiblename: ox
+  version: 0.6.10
+  origversion: null
+  status: outdated
+  summary: Independent Rust text editor that runs in your terminal
+  maintainers:
+    - lythe1107@gmail.com
+  licenses:
+    - GPL-2.0-only
+- repo: nix_stable_25_05
+  srcname: ox
+  visiblename: ox
+  version: 0.7.7
+  origversion: null
+  status: outdated
+  summary: Independent Rust text editor that runs in your terminal
+  maintainers:
+    - lythe1107@gmail.com
+    - kachick1@gmail.com
+  licenses:
+    - GPL-2.0-only
 - repo: nix_stable_26_05
   srcname: ox
   visiblename: ox
   version: 0.7.7
   origversion: null
-  status: newest
+  status: outdated
   summary: Independent Rust text editor that runs in your terminal
   maintainers:
     - lythe1107@gmail.com
+  licenses:
+    - GPL-2.0-only
+- repo: nix_stable_26_11
+  srcname: ox
+  visiblename: ox
+  version: 0.7.7
+  origversion: null
+  status: outdated
+  summary: Independent Rust text editor that runs in your terminal
+  maintainers:
+    - nix@4rsxyzt.fyi
   licenses:
     - GPL-2.0-only
 - repo: nix_unstable
@@ -120,7 +131,7 @@
   visiblename: ox
   version: 0.7.7
   origversion: null
-  status: newest
+  status: outdated
   summary: Independent Rust text editor that runs in your terminal
   maintainers:
     - nix@4rsxyzt.fyi
@@ -129,7 +140,7 @@
 - repo: t2
   srcname: ox
   visiblename: ox
-  version: 0.7.7
+  version: 0.8.0
   origversion: null
   status: newest
   summary: The simple but flexible text editor
@@ -146,7 +157,7 @@
   visiblename: ox
   version: 0.7.7
   origversion: 0.7.7_2
-  status: newest
+  status: outdated
   summary: Independent Rust text editor that runs in your terminal
   maintainers:
     - komeilparseh@disroot.org
