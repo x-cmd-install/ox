@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1525338,
       "digest": "sha256:c0dd7aed7cf7874561010033f743139e872815e543c4c03270be497188293e57",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-14T15:43:45Z",
       "updated_at": "2026-12-14T15:43:46Z",
       "browser_download_url": "https://github.com/curlpipe/ox/releases/download/0.8.0/ox-0.8.0-1.x86_64.rpm"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 6316032,
       "digest": "sha256:4f21cccf7272ee0e092a28a57ec1cd8a6535ceabb33017204c32f45744c2cd7e",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-14T15:43:41Z",
       "updated_at": "2026-12-14T15:43:44Z",
       "browser_download_url": "https://github.com/curlpipe/ox/releases/download/0.8.0/ox.exe"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1388880,
       "digest": "sha256:9038a8f23138ab193dfe0b7da91414ffe1b281e56f91f350815cea5bf5d7c3c5",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-12-14T15:43:44Z",
       "updated_at": "2026-12-14T15:43:45Z",
       "browser_download_url": "https://github.com/curlpipe/ox/releases/download/0.8.0/ox_0.8.0-1_amd64.deb"
