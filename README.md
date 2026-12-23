@@ -26,13 +26,13 @@ Total: **15,364** lines of code across **68** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **2.7 / 10**
+Overall score: **3.7 / 10**
 
 Lowest-scoring checks:
 
+- **Code-Review** (3/10) — Found 1/3 approved changesets -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (2/10) — Found 1/4 approved changesets -- score normalized to 2
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 1 | 1 | 0 | 0 | 24 |
-| last60d | 2026-10-23 | 1 | 1 | 1 | 0 | 0 | 24 |
-| 90d | 2026-09-23 | 1 | 1 | 1 | 0 | 0 | 24 |
-| last180d | 2026-06-25 | 1 | 1 | 1 | 0 | 0 | 24 |
-| 360d | 2025-12-27 | 1 | 1 | 2 | 0 | 3 | 24 |
-| last720d | 2025-01-01 | 2 | 2 | 6 | 3 | 18 | 28 |
+| 30d | 2026-11-23 | 1 | 1 | 1 | 0 | 0 | 24 |
+| last60d | 2026-10-24 | 1 | 1 | 1 | 0 | 0 | 24 |
+| 90d | 2026-09-24 | 1 | 1 | 1 | 0 | 0 | 24 |
+| last180d | 2026-06-26 | 1 | 1 | 1 | 0 | 0 | 24 |
+| 360d | 2025-12-28 | 1 | 1 | 2 | 0 | 3 | 24 |
+| last720d | 2025-01-02 | 2 | 2 | 6 | 3 | 18 | 28 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for ox lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:06:10Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:44:35Z._
