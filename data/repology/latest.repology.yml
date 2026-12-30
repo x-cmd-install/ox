@@ -60,9 +60,9 @@
   srcname: editors/ox
   binname: ox
   visiblename: ox
-  version: 0.7.7
+  version: 0.8.0
   origversion: null
-  status: outdated
+  status: newest
   summary: An independent Rust text editor that runs in your terminal!
   maintainers:
     - herbygillot@github
@@ -150,6 +150,30 @@
     - GPL
   categories:
     - extra/base
+- repo: vaur
+  srcname: ox-bin
+  binname: ox-bin
+  visiblename: ox-bin
+  version: 0.7.7
+  origversion: 0.7.7-1
+  status: outdated
+  summary: An independent Rust text editor that runs in your terminal!
+  maintainers:
+    - curlpipe@aur
+  licenses:
+    - GPLv2
+- repo: vaur
+  srcname: ox-git
+  binname: ox-git
+  visiblename: ox-git
+  version: 0.7.7
+  origversion: 0.7.7-1
+  status: rolling
+  summary: An independent Rust text editor that runs in your terminal!
+  maintainers:
+    - curlpipe@aur
+  licenses:
+    - GPLv2
 - repo: void_x86_64
   subrepo: x86_64
   srcname: ox
